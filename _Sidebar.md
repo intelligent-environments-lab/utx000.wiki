@@ -4,6 +4,6 @@
 
 # Study Considerations
 
-[Data Considerations](https://github.com/intelligent-environments-lab/utx000/wiki/Data-Considerations)
+[Data](https://github.com/intelligent-environments-lab/utx000/wiki/Data)
 
-[Variable Considerations](https://github.com/intelligent-environments-lab/utx000/wiki/Variables)
+[Variables](https://github.com/intelligent-environments-lab/utx000/wiki/Variables)
