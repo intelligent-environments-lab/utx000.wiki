@@ -2,6 +2,16 @@
 
 [UTx000 at a Glance](https://github.com/intelligent-environments-lab/utx000/wiki/UTx000-At-a-Glance)
 
+# Technology-Based Modalities
+
+[BEVO Beacon](https://github.com/intelligent-environments-lab/utx000/wiki/BEVO-Beacon)
+
+[Beiwe](https://github.com/intelligent-environments-lab/utx000/wiki/Beiwe)
+
+[Fitbit](https://github.com/intelligent-environments-lab/utx000/wiki/Fitbit-Inspire-HR)
+
+# Other Modalities
+
 # Study Considerations
 
 [Data](https://github.com/intelligent-environments-lab/utx000/wiki/Data)
