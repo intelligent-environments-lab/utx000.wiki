@@ -44,10 +44,14 @@ As we begin to summarize the data, we might create derivatives or summary statis
 ## Variable Suffix
 We will keep track of the study the variable pertains to by attaching a suffix to the end of the variable name after the root and any modifiers. A Key file exists [here](https://github.com/intelligent-environments-lab/utx000/blob/master/references/WCWH%20Study%20Key.xlsx) that explains what each suffix means. An example might be:
 
-- Median evening light level for utx000 study -> lux_evening_median_ux_s20
+- **BEVO Beacon:** Median evening light level for utx000 study -> lux_evening_median_ux_s20
+- **Beiwe:** 
+- **Fitbit:**
 
 The suffix, "ux_s20", denotes the study title (utx000) and some indication of the start time of the study, in this case, Spring 2020. 
 
 In the case that there were multiple deployments or samples taken, you can denote the sample/deployment number before the study title. For instance, there were two deployments of the beacons in the ut2000 study so:
 
-- 25% percentile PM2.5 concentration from the second deployment in the UT2000 study -> pm_2p5_25percentile_2_ut2000_s19
+- **BEVO Beacon:** 25% percentile PM2.5 concentration from the second deployment in the UT2000 study -> pm_2p5_25percentile_2_ut2000_s19
+- **Beiwe:** 
+- **Fitbit:**
