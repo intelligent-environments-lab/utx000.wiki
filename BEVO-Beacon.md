@@ -1,4 +1,32 @@
-The Building EnVironment and Occupancy Beacon, or otherwise named the BEVO Beacon, was the small environmental monitoring device created by the [Intelligent Environments Lab](https://nagy.caee.utexas.edu) under the guidance of [Dr. Zoltan Nagy](https://nagy.caee.utexas.edu/team/prof-zoltan-nagy-phd/) with help and feedback from the [Whole Communities, Whole Health](https://bridgingbarriers.utexas.edu/whole-communities-whole-health/) team and community. 
+The Building EnVironment and Occupancy Beacon, or otherwise named the BEVO Beacon, is the small environmental monitoring device created by the [Intelligent Environments Lab](https://nagy.caee.utexas.edu) under the guidance of [Dr. Zoltan Nagy](https://nagy.caee.utexas.edu/team/prof-zoltan-nagy-phd/) with help and feedback from the [Whole Communities, Whole Health](https://bridgingbarriers.utexas.edu/whole-communities-whole-health/) team and community. 
+
+The BEVO Beacon leverages data collected by multiple affordable and commercially-available sensors to monitor multiple aspects of a person's indoor environment. There are multiple generations of the BEVO Beacon, explained in more detail below, but all are powered by a Raspberry Pi (RPi) connected to multiple sensors through printed circuit boards (PCBs) developed by the IEL team. 
+
+# BEVO Beacons Through the Generations
+The following sections detail the history and development of the BEVO Beacon. 
+
+## Generation 1 - The Grandfather
+The first BEVO Beacon was developed solely by IEL's Sepehr Bastami in the Fall of 2018 and was distributed to 5 participants in the UT1000 study and another 10 in the UT2000 study. 
+
+<img src="https://github.com/intelligent-environments-lab/utx000/blob/master/images/beacons/ut1000_beacon.JPG" alt="BB1" width="400"/>
+
+This generation featured the following sensors:
+- Plantower PMS5003 Particulate Matter Sensor
+- Adafruit SGP30 Total Volatile Organic Compounds Sensor
+- Adafruit SHT31-D Temperature and Relative Humidity Sensor
+- Adafruit PCF8523 Battery-Powered Real-Time Clock 
+
+The baseboards used to mount the components, brackets used to hold the PMS50003 in place, and the plexiglass covers were manufactured in the [Texas Inventionworks](https://inventionworks.engr.utexas.edu) using laser cutting and 3D printing technologies. Heat management and issues pertaining to airflow to the sensors were ultimately why this model was discontinued in favor of the second generation. 
+
+## Generation 2 - The Double-Decker
+The second generation of the BEVO Beacon featured a two-level design where the RPi was separated from the other sensors and cooled with a fan to help with heat regulation issues that plagued the temperature, relative humidity, and particulate matter sensor operation in the first generation. 
+
+![BB2]()
+
+The assembly of the beacon in CAD can be found [here](https://www.youtube.com/watch?v=IgZu1Xf4Xr0). This generation incu
+
+
+## Generation 3 - The IAQ Beacon
 
 # Acknowledgements
 The following people were instrumental in the development and production of some or all of the BEVO Beacon devices.
