@@ -27,11 +27,20 @@ This generation featured the following sensors:
 The baseboards used to mount the components, brackets used to hold the PMS50003 in place, and the plexiglass covers were manufactured in the [Texas Inventionworks](https://inventionworks.engr.utexas.edu) using laser cutting and 3D printing technologies. Heat management and issues pertaining to airflow to the sensors were ultimately why this model was discontinued in favor of the second generation. 
 
 ## Generation 2 - The Double-Decker
-The second generation of the BEVO Beacon featured a two-level design where the RPi was separated from the other sensors and cooled with a fan to help with heat regulation issues that plagued the temperature, relative humidity, and particulate matter sensor operation in the first generation. 
+The second generation of the BEVO Beacon featured a two-level design where the RPi was separated from the other sensors and cooled by a fan to help with the heat regulation issues that plagued the temperature, relative humidity, and particulate matter sensors in the first generation. 
 
-![BB2]()
+<img src="https://github.com/intelligent-environments-lab/utx000/blob/master/images/beacons/ut2000_beacon_iel.png" alt="BB2" align="right" width="400"/>
 
-The assembly of the beacon in CAD can be found [here](https://www.youtube.com/watch?v=IgZu1Xf4Xr0). This generation incu
+This generation featured the following sensors:
+* Plantower PMS5003 Particulate Matter Sensor
+* Adafruit SGP30 Total Volatile Organic Compounds Sensor
+* Adafruit SHT31-D Temperature and Relative Humidity Sensor
+* Adafruit PCF8523 Battery-Powered Real-Time Clock
+* 128px X 64px OLED Module Display
+* 30mm X 30mm Brushless Cooling Fan
+* Omnidirectional Microphone with On/Off Functionality
+
+A video of the assembly of the beacon in CAD can be found [here](https://www.youtube.com/watch?v=IgZu1Xf4Xr0).
 
 
 ## Generation 3 - The IAQ Beacon
@@ -45,3 +54,11 @@ The following people were instrumental in the development and production of some
 - Kingsley Nweye
 - June Young Park, PhD
 - Tung To
+
+<img src="https://github.com/intelligent-environments-lab/utx000/blob/master/images/beacons/ut2000_building_kingsley.JPG" alt="BB1" align="left" width="300"/>
+
+<img src="https://github.com/intelligent-environments-lab/utx000/blob/master/images/beacons/ut2000_building_sep.JPG" alt="BB1" align="center" width="300"/>
+
+<img src="https://github.com/intelligent-environments-lab/utx000/blob/master/images/beacons/ut2000_building_hagen.JPG" alt="BB1" align="right" width="300"/>
+
+<img src="https://github.com/intelligent-environments-lab/utx000/blob/master/images/beacons/ut2000_building_sep_kingsley_hagen.JPGg" alt="BB1" align="center" width="960"/>
