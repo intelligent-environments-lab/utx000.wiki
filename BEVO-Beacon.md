@@ -10,7 +10,8 @@ The following sections detail the history and development of the BEVO Beacon.
 ## Generation 1 - The Grandfather
 The first BEVO Beacon was developed solely by IEL's Sepehr Bastami in the Fall of 2018 and was distributed to 5 participants in the UT1000 study and another 10 in the UT2000 study. 
 
-<img src="https://github.com/intelligent-environments-lab/utx000/blob/master/images/beacons/ut1000_beacon.png" alt="BB1" width="400"/>
+
+<img src="https://github.com/intelligent-environments-lab/utx000/blob/master/images/beacons/ut1000_beacon.png" alt="BB1" align="right" width="400"/>
 
 This generation featured the following sensors:
 * Plantower PMS5003 Particulate Matter Sensor
