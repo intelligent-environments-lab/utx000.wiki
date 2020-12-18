@@ -42,6 +42,7 @@ This generation featured the following sensors:
 
 A video of the assembly of the beacon in CAD can be found [here](https://www.youtube.com/watch?v=IgZu1Xf4Xr0).
 
+Despite the better performance of this generation in testing, they were only deployed once for a test to a few students on campus but for the UT2000 or UTX000 studies. This model was discontinued because of newer sensor technologies that arrived on the scene and because of the lack of sensing capability. 
 
 ## Generation 3 - The IAQ Beacon
 
@@ -59,6 +60,6 @@ The following people were instrumental in the development and production of some
 
 <img src="https://github.com/intelligent-environments-lab/utx000/blob/master/images/beacons/ut2000_building_Sep.JPG" alt="BB1" align="center" width="280"/>
 
-<img src="https://github.com/intelligent-environments-lab/utx000/blob/master/images/beacons/ut2000_building_hagen.JPG" alt="BB1" align="right" width="280"/><br>
+<img src="https://github.com/intelligent-environments-lab/utx000/blob/master/images/beacons/ut2000_building_hagen.JPG" alt="BB1" align="right" width="280"/>
 
-<img src="https://github.com/intelligent-environments-lab/utx000/blob/master/images/beacons/ut2000_building_sep_kingsley_hagen.JPG" alt="BB1" align="center" width="960"/>
+<br><img src="https://github.com/intelligent-environments-lab/utx000/blob/master/images/beacons/ut2000_building_sep_kingsley_hagen.JPG" alt="BB1" align="center" width="960"/>
