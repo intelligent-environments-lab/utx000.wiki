@@ -56,10 +56,10 @@ The following people were instrumental in the development and production of some
 - June Young Park, PhD
 - Tung To
 
-<img src="https://github.com/intelligent-environments-lab/utx000/blob/master/images/beacons/ut2000_building_kingsley.JPG" alt="BB1" align="left" width="290"/>
+<img src="https://github.com/intelligent-environments-lab/utx000/blob/master/images/beacons/ut2000_building_kingsley.JPG" alt="BB1" align="left" width="285"/>
 
-<img src="https://github.com/intelligent-environments-lab/utx000/blob/master/images/beacons/ut2000_building_Sep.JPG" alt="BB1" align="center" width="290"/>
+<img src="https://github.com/intelligent-environments-lab/utx000/blob/master/images/beacons/ut2000_building_Sep.JPG" alt="BB1" align="center" width="285"/>
 
-<img src="https://github.com/intelligent-environments-lab/utx000/blob/master/images/beacons/ut2000_building_hagen.JPG" alt="BB1" align="right" width="290"/>
+<img src="https://github.com/intelligent-environments-lab/utx000/blob/master/images/beacons/ut2000_building_hagen.JPG" alt="BB1" align="right" width="285"/>
 
 <br><img src="https://github.com/intelligent-environments-lab/utx000/blob/master/images/beacons/ut2000_building_sep_kingsley_hagen.JPG" alt="BB1" align="center" width="960"/>
