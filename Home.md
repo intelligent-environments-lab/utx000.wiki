@@ -22,5 +22,3 @@ Welcome to the UTX000 Wiki Page! Please use the sidebar on the right or the link
 [**Variables**](https://github.com/intelligent-environments-lab/utx000/wiki/Variables): Information regarding the variable names used in the processed datasets. 
 
 -------
-
-<p><small>Please direct any questions to Hagen Fritz at hagenfritz@utexas.edu</small></p>
