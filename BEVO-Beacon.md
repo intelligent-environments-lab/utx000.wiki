@@ -1,3 +1,5 @@
+<img src="https://github.com/intelligent-environments-lab/utx000/blob/master/images/beacons/ut1000_beacon_header.png" alt="BB1" align="center" width="960"/>
+
 The Building EnVironment and Occupancy Beacon, or otherwise named the BEVO Beacon, is the small environmental monitoring device created by the [Intelligent Environments Lab](https://nagy.caee.utexas.edu) under the guidance of [Dr. Zoltan Nagy](https://nagy.caee.utexas.edu/team/prof-zoltan-nagy-phd/) with help and feedback from the [Whole Communities, Whole Health](https://bridgingbarriers.utexas.edu/whole-communities-whole-health/) team and community. 
 
 The BEVO Beacon leverages data collected by multiple affordable and commercially-available sensors to monitor multiple aspects of a person's indoor environment. There are multiple generations of the BEVO Beacon, explained in more detail below, but all are powered by a Raspberry Pi (RPi) connected to multiple sensors through printed circuit boards (PCBs) developed by the IEL team. 
@@ -8,7 +10,7 @@ The following sections detail the history and development of the BEVO Beacon.
 ## Generation 1 - The Grandfather
 The first BEVO Beacon was developed solely by IEL's Sepehr Bastami in the Fall of 2018 and was distributed to 5 participants in the UT1000 study and another 10 in the UT2000 study. 
 
-<img src="https://github.com/intelligent-environments-lab/utx000/blob/master/images/beacons/ut1000_beacon.JPG" alt="BB1" align="left" width="960"/>
+<img src="https://github.com/intelligent-environments-lab/utx000/blob/master/images/beacons/ut1000_beacon.png" alt="BB1" align="left" width="400"/>
 
 This generation featured the following sensors:
 - Plantower PMS5003 Particulate Matter Sensor
