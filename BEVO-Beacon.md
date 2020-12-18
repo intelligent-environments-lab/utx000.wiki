@@ -17,7 +17,7 @@ This generation featured the following sensors:
 * Plantower PMS5003 Particulate Matter Sensor
 * Adafruit SGP30 Total Volatile Organic Compounds Sensor
 * Adafruit SHT31-D Temperature and Relative Humidity Sensor
-* Adafruit PCF8523 Battery-Powered Real-Time Clock 
+* Adafruit PCF8523 Battery-Powered Real-Time Clock <br>
 
 The baseboards used to mount the components, brackets used to hold the PMS50003 in place, and the plexiglass covers were manufactured in the [Texas Inventionworks](https://inventionworks.engr.utexas.edu) using laser cutting and 3D printing technologies. Heat management and issues pertaining to airflow to the sensors were ultimately why this model was discontinued in favor of the second generation. 
 
