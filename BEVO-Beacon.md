@@ -29,7 +29,7 @@ The baseboards used to mount the components, brackets used to hold the PMS50003 
 ## Generation 2 - The Double-Decker
 The second generation of the BEVO Beacon featured a two-level design where the RPi was separated from the other sensors and cooled by a fan to help with the heat regulation issues that plagued the temperature, relative humidity, and particulate matter sensors in the first generation. 
 
-<img src="https://github.com/intelligent-environments-lab/utx000/blob/master/images/beacons/ut1000_beacon_iel_stylized.png" alt="BB2" align="right" width="400"/>
+<img src="https://github.com/intelligent-environments-lab/utx000/blob/master/images/beacons/ut2000_beacon_iel_stylized.png" alt="BB2" align="right" width="400"/>
 
 This generation featured the following sensors:
 * Plantower PMS5003 Particulate Matter Sensor
@@ -47,7 +47,7 @@ Despite the better performance of this generation in testing, they were only dep
 ## Generation 3 - The IAQ Beacon
 The most recent model is one of the most compact and partitions the RPi from the sensors while still providing cooling with the same fan. Even more sensors are included to better characterize the indoor environmental quality.
 
-<img src="https://github.com/intelligent-environments-lab/utx000/blob/master/images/beacons/utx000_beacon.png" alt="BB3" align="right" width="400"/>
+<img src="https://github.com/intelligent-environments-lab/utx000/blob/master/images/beacons/utx000_beacon.png" alt="BB3" align="right" width="350"/>
 
 This generation featured the following sensors:
 * Sensirion SDS30 Particulate Matter Sensor
@@ -58,6 +58,8 @@ This generation featured the following sensors:
 * Adafruit TSL2591 Light Sensor
 * Adafruit PCF8523 Battery-Powered Real-Time Clock
 * 30mm X 30mm Brushless Cooling Fan
+
+This generation has received the most attention and has been pre- and post-calibration before its deployment in both cohorts of the UTX000 study. The software, hardware, and design are still being refined. 
 
 # Acknowledgements
 The following people were instrumental in the development and production of some or all of the BEVO Beacon devices.
