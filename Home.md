@@ -10,7 +10,7 @@ Welcome to the UTX000 Wiki Page! Please use the sidebar on the right or the link
 [**Fitbit Inspire HR**](https://github.com/intelligent-environments-lab/utx000/wiki/Fitbit-Inspire-HR): Wearable activity monitor developed by [Fitbit](https://www.fitbit.com/global/us/home).
 
 # Other Modalities
-[**REDCap**]()
+[**REDCap**](https://github.com/intelligent-environments-lab/utx000/wiki/REDCap): A secure web platform for building and managing online databases and surveys.
 
 [**Hair and Saliva Collection**]()
 
