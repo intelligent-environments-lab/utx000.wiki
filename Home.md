@@ -1,6 +1,6 @@
 Welcome to the UTX000 Wiki Page! Please use the sidebar on the right or the links below to navigate through the various sections of this project.
 
-[UTX000 at a Glance](https://github.com/intelligent-environments-lab/utx000/wiki/UTX000-At-a-Glance): Some basics about the history of the study, its purpose, and what the future holds.
+[**UTX000 at a Glance**](https://github.com/intelligent-environments-lab/utx000/wiki/UTX000-At-a-Glance): Some basics about the history of the study, its purpose, and what the future holds.
 
 # Technology-Based Modalities
 [BEVO Beacon](https://github.com/intelligent-environments-lab/utx000/wiki/BEVO-Beacon): Our affordable, environmental sensing device developed in-house by the team of the [Intelligent Environments Lab](https://nagy.caee.utexas.edu).
