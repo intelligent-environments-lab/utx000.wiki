@@ -12,6 +12,8 @@
 
 # Other Modalities
 
+[REDCap](https://github.com/intelligent-environments-lab/utx000/wiki/REDCap)
+
 # Study Considerations
 
 [Data](https://github.com/intelligent-environments-lab/utx000/wiki/Data)
