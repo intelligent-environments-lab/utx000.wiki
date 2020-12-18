@@ -45,6 +45,19 @@ A video of the assembly of the beacon in CAD can be found [here](https://www.you
 Despite the better performance of this generation in testing, they were only deployed once for a test to a few students on campus but for the UT2000 or UTX000 studies. This model was discontinued because of newer sensor technologies that arrived on the scene and because of the lack of sensing capability. 
 
 ## Generation 3 - The IAQ Beacon
+The most recent model is one of the most compact and partitions the RPi from the sensors while still providing cooling with the same fan. Even more sensors are included to better characterize the indoor environmental quality.
+
+<img src="https://github.com/intelligent-environments-lab/utx000/blob/master/images/beacons/utx000_beacon.png" alt="BB3" align="right" width="400"/>
+
+This generation featured the following sensors:
+* Sensirion SDS30 Particulate Matter Sensor
+* Sensirion SCD30 Carbon Dioxide Sensor
+* Sensirion SVM30 Total Volatile Organic Compounds Sensor
+* SPEC DGS Nitrogen Dioxide Sensor
+* SPEC DGS Carbon Monoxide Sensor
+* Adafruit TSL2591 Light Sensor
+* Adafruit PCF8523 Battery-Powered Real-Time Clock
+* 30mm X 30mm Brushless Cooling Fan
 
 # Acknowledgements
 The following people were instrumental in the development and production of some or all of the BEVO Beacon devices.
