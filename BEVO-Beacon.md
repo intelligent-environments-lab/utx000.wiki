@@ -29,7 +29,7 @@ The baseboards used to mount the components, brackets used to hold the PMS50003 
 ## Generation 2 - The Double-Decker
 The second generation of the BEVO Beacon featured a two-level design where the RPi was separated from the other sensors and cooled by a fan to help with the heat regulation issues that plagued the temperature, relative humidity, and particulate matter sensors in the first generation. 
 
-<img src="https://github.com/intelligent-environments-lab/utx000/blob/master/images/beacons/ut2000_beacon_iel_sylized.png" alt="BB2" align="right" width="400"/>
+<img src="https://github.com/intelligent-environments-lab/utx000/blob/master/images/beacons/ut1000_beacon_iel_stylized.png" alt="BB2" align="right" width="400"/>
 
 This generation featured the following sensors:
 * Plantower PMS5003 Particulate Matter Sensor
