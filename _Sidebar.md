@@ -22,6 +22,6 @@
 
 # Outcomes
 
-[Findings]()
+[Findings](https://github.com/intelligent-environments-lab/utx000/wiki/Findings)
 
-[Publications]()
+[Publications](https://github.com/intelligent-environments-lab/utx000/wiki/Publications)
